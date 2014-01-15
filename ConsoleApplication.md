@@ -1,4 +1,3 @@
-
 #  BitDiffer Console Application
 
 The console application gives you a command-line interface from which you can
@@ -38,8 +37,7 @@ Output raw details to given file
 
 ###  Filter Options
 
-For a description of these options, refer to the topic [View Filters](View
-Filter.html).
+For a description of these options, refer to the topic [View Filters](ViewFilter).
 
 -all
 Report all items instead of just changed items
@@ -55,8 +53,8 @@ Ignore changes in assembly attributes
 
 ###  Advanced Options
 
-For a description of these options, refer to the topic [ Configuration
-Options](Configuration.html).
+For a description of these options, refer to the topic [Configuration
+Options](Configuration).
 
 -nomulti
 Do not multithread
