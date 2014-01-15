@@ -1,4 +1,3 @@
-
 #  Desktop GUI Application
 
 After creating or opening a comparison set, the results are presented in
@@ -62,7 +61,7 @@ the comparison, click on the item name in the leftmost column.
 This pane shows the detailed breakdown of the item you selected in the content
 pane.
 
-![](bottom_pane.png)
+![](DesktopApplication3.png)
 
 This pane displays a description of the changed item(s) in the cell you
 selected in the content pane. If you selected the leftmost named item in the
