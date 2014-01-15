@@ -1,10 +1,8 @@
-
 #  Frequently Asked Questions
 
 Answers to some common questions and issues can be found below:
 
-##  Some assemblies appear with an error icon and there are error messages in
-the logfile. What causes this?
+##  Some assemblies appear with an error icon and there are error messages in the logfile. What causes this?
 
 The most likely cause is assembly references. Make sure that all assemblies
 referenced by the assemblies you are comparing are available to BitDiffer,
@@ -16,8 +14,7 @@ installed.
 Another possible cause is version conflict issues. Try selecting "High"
 isolation level in the [Configuration](Configuration.html) options.
 
-##  I renamed a method, but it is displayed as a method removed and a new
-method added. Why is it displayed this way?
+##  I renamed a method, but it is displayed as a method removed and a new method added. Why is it displayed this way?
 
 BitDiffer uses all possible information to correlate items across assemblies -
 in most cases, it must rely on the _name_ of the method, class, enum, etc., in
@@ -60,8 +57,7 @@ A breaking change is shown in red text in the main comparison view and
 assemblies which contain breaking changes are shown in red text in the
 assembly list window.
 
-##  My assembly has an AssemblyVersionAttribute but it does not appear in the
-list of attributes in the comparison window. Why not?
+##  My assembly has an AssemblyVersionAttribute but it does not appear in the list of attributes in the comparison window. Why not?
 
 The AssemblyVersionAttribute is actually a special compiler directive which is
 intercepted and replaced with an embedded version number in the assembly
