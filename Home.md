@@ -1,42 +1,54 @@
-# Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+#  BitDiffer
 
-## Wiki features
+BitDiffer is a GUI and command line tool that allows you to compare multiple versions of assemblies for all types of changes and drill down to find the smallest changes, public or private.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+###  Compare Everything
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+View changes in the GUI interface which highlights breaking changes and
+publicly visible changes. Browse through the grid of changes in order to
+quickly determine their impact, or export reports to keep a record.
 
-Go ahead and try:
+You can compare implementation of methods and properties, not just the
+declarations. You can compare protected, internal and private items as well as
+just the exported public types.
 
-```
-$ git clone https://grennis@bitbucket.org/grennis/bitdiffer-win.git/wiki
-```
+BitDiffer will catalog and compare:
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+  * Classes
+  * Interfaces
+  * Properties
+  * Fields
+  * Methods
+  * Attributes
+  * Events
+  * Assembly Attributes
 
-## Syntax highlighting
+###  Compare Across Time
+
+You don't have to be limited to comparing just two versions of assembly. You
+can also load up a series of versions and review them side-by-side to see how
+they all changed across time.
+
+You can load assemblies with the strong name from different locations and
+compare across them.
+
+You can compare entire directories of assemblies at once, to perform complete
+build comparisons in one click.
+
+###  Command Line Support
+
+Run BitDiffer as part of your automated build, deployment, or migration
+process and automate the process of generating change reports on the
+assemblies that you are handling.
+
+Archive reports historically to have an accurate picture of what changed at
+the binary level in your assemblies as your deploy them. Generate high-level
+summary reports with breaking change information, or generate verbose reports
+with fine details of every aspect of your build.
+
+You can perform these tasks using the built-in command line support of
+BitDiffer, which runs silently to easily integrate into your build or
+deployment process.
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://www.pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
