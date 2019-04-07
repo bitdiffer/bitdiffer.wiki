@@ -15,14 +15,14 @@ save the set to a BitDiffer .cset file.
 To execute the comparison from the command line, simply pass the .cset file
 name to the BitDiffer command line:
 
-C:\&gt; BitDiffer.Console.exe -out "report.html" "file.cset"
+    BitDiffer.Console.exe -out "report.html" "file.cset"
 
 ##  Passing All Information in Arguments
 
 You can also run the BitDiffer console and specify the complete set of options
 on the command line:
 
-BitDiffer.Console.exe [options] "file1" "file2" ... "fileN"
+    BitDiffer.Console.exe [options] "file1" "file2" ... "fileN"
 
 ###  General Options
 
@@ -73,14 +73,12 @@ Load into execution context rather than reflection context
 
 Compare public types of three assemblies and output results to an HTML report:
 
-C:\&gt; BitDiffer.Console.exe -publiconly -out "report.html"
-"C:\Temp\Assembly1.dll" "C:\Temp\Assembly2.dll" "C:\Temp\Assembly3.dll"
+    BitDiffer.Console.exe -publiconly -out "report.html" "C:\Temp\Assembly1.dll" "C:\Temp\Assembly2.dll" "C:\Temp\Assembly3.dll"
 
 Compare all assemblies in three directories (ignore method implementations)
 and output results to an XML report:
 
-C:\&gt; BitDiffer.Console.exe -noimpl -out "report.xml" "C:\Temp1" "C:\Temp2"
-"C:\Temp3"
+    BitDiffer.Console.exe -noimpl -out "report.xml" "C:\Temp1" "C:\Temp2" "C:\Temp3"
 
   
 
